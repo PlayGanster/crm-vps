@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(systemctl *)",
+      "Bash(pm2 *)",
+      "Bash(npx *)",
+      "Bash(git clone *)",
+      "Bash(rm *)",
+      "Bash(mv *)",
+      "Bash(nginx *)",
+      "Bash(pkill *)",
+      "Bash(sleep *)",
+      "Bash(cat *)",
+      "Bash(cp *)"
+    ]
+  },
+  "$version": 3
+}
